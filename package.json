@@ -1,0 +1,18 @@
+{
+  "name": "coffee-reorder",
+  "version": "2.0.0",
+  "description": "Voice-triggered coffee reorder automation for Modern Standard Coffee",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.0.0",
+    "express": "^4.18.0",
+    "node-fetch": "^2.7.0",
+    "nodemailer": "^6.9.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
